@@ -1,0 +1,15 @@
+h1{
+
+    color: rgb(178, 238, 13);
+}
+
+img{
+    box-shadow: inset;
+    width: 200px;
+    height: 200px;
+    border-radius: 10px;
+    image-orientation: inherit;
+}
+body{
+    background-color: rgb(5, 90, 113);
+}
